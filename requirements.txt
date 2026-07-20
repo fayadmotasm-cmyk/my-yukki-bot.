@@ -1,5 +1,0 @@
-telebot
-psutil
-cryptography
-chardet
-requests
